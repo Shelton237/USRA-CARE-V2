@@ -4005,3 +4005,26 @@ To github.com:Shelton237/USRA-CARE-V2.git
 rm 'backup_2026-11-23_02-00-01.sql.gz'
 [2026-12-03 02:00:02] Supprime : backup_2026-11-23_02-00-01.sql.gz
 [2026-12-03 02:00:02] Supprime : backup_2026-11-23_02-00-01.sql.gz
+[db-backups 458c486] backup: 2026-12-03_02-00-01 — 376K — 10/10 fichiers
+ 3 files changed, 23 insertions(+)
+ delete mode 100644 backup_2026-11-23_02-00-01.sql.gz
+ create mode 100644 backup_2026-12-03_02-00-01.sql.gz
+To github.com:Shelton237/USRA-CARE-V2.git
+   d84be04..458c486  db-backups -> db-backups
+[2026-12-03 02:00:04] OK Push GitHub — branche db-backups
+[2026-12-03 02:00:04] OK Push GitHub — branche db-backups
+[2026-12-03 02:00:04] Fin sauvegarde — 10/10 sauvegardes conservees
+[2026-12-03 02:00:04] Fin sauvegarde — 10/10 sauvegardes conservees
+[2026-12-03 02:00:04] ========================================
+[2026-12-03 02:00:04] ========================================
+[2026-12-04 02:00:01] ========================================
+[2026-12-04 02:00:01] ========================================
+[2026-12-04 02:00:01] Debut sauvegarde — 2026-12-04_02-00-01
+[2026-12-04 02:00:01] Debut sauvegarde — 2026-12-04_02-00-01
+[2026-12-04 02:00:02] OK Dump : backup_2026-12-04_02-00-01.sql.gz (376K)
+[2026-12-04 02:00:02] OK Dump : backup_2026-12-04_02-00-01.sql.gz (376K)
+[2026-12-04 02:00:02] Backups existants avant nettoyage : 11
+[2026-12-04 02:00:02] Backups existants avant nettoyage : 11
+rm 'backup_2026-11-24_02-00-01.sql.gz'
+[2026-12-04 02:00:02] Supprime : backup_2026-11-24_02-00-01.sql.gz
+[2026-12-04 02:00:02] Supprime : backup_2026-11-24_02-00-01.sql.gz
